@@ -1,0 +1,29 @@
+📌 API Structure (NestJS)
+Base URL
+http://localhost:3000/api/v1
+
+1. Auth Module
+Method	Endpoint	Description
+POST	/auth/register	Register new user
+POST	/auth/login	User login (returns JWT)
+GET	/auth/profile	Get user profile (JWT req.)
+2. Resume Module
+Method	Endpoint	Description
+POST	/resume/upload	Upload master resume (DOCX/PDF)
+GET	/resume/:id	Get uploaded resume (metadata)
+DELETE	/resume/:id	Delete resume
+3. Job Description Module
+Method	Endpoint	Description
+POST	/job/description	Submit a job description
+GET	/job/:id	Get a stored job description
+DELETE	/job/:id	Delete job description
+4. Tailor Module
+Method	Endpoint	Description
+POST	/tailor	Generate tailored resume (AI call)
+GET	/tailor/:id	Get tailored resume metadata
+GET	/tailor/:id/download	Download tailored resume (DOCX/PDF)
+5. History Module
+Method	Endpoint	Description
+GET	/history/resumes	Get all uploaded resumes of a user
+GET	/history/jobs	Get all job descriptions of a user
+GET	/history/tailors	Get all tailored resumes of a user
